@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "appVersion": "github-actions-0.2.0",
-  "generatedAt": "2026-12-01T02:27:59.808Z",
+  "generatedAt": "2026-12-02T02:54:05.702Z",
   "title": "台灣藥師持續教育課程索引",
   "rareDefinition": "關鍵字議題提示，不代表正式採認積分",
   "courses": [
@@ -46,7 +46,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/73789dea06454a03a59ae20ab8733f3f",
       "firstSeenAt": "2026-11-25T08:46:02.436Z",
-      "lastUpdatedAt": "2026-12-01T02:28:04.428Z",
+      "lastUpdatedAt": "2026-12-02T02:54:12.419Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。",
       "evidence": {
         "dates": "116/07/10~116/07/10",
@@ -121,7 +121,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/58ae8f9a7e3740429cea26e6d46c9126",
       "firstSeenAt": "2026-11-25T08:46:02.437Z",
-      "lastUpdatedAt": "2026-12-01T02:28:04.825Z",
+      "lastUpdatedAt": "2026-12-02T02:54:12.910Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "116/01/20~116/01/20",
@@ -196,7 +196,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/d09d2e1cf7484bf995748cc65c1f603f",
       "firstSeenAt": "2026-11-04T01:26:39.599Z",
-      "lastUpdatedAt": "2026-12-01T02:28:05.088Z",
+      "lastUpdatedAt": "2026-12-02T02:54:13.213Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "116/01/14~116/05/12",
@@ -311,7 +311,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/a5938c31a295491d9a365857cb0c3976",
       "firstSeenAt": "2026-11-20T07:26:30.111Z",
-      "lastUpdatedAt": "2026-12-01T02:28:05.430Z",
+      "lastUpdatedAt": "2026-12-02T02:54:14.765Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "116/01/14~116/01/14",
@@ -426,7 +426,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/7f2963862fb542128fb811f490818462",
       "firstSeenAt": "2026-11-04T01:26:39.601Z",
-      "lastUpdatedAt": "2026-12-01T02:28:05.786Z",
+      "lastUpdatedAt": "2026-12-02T02:54:15.255Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。",
       "evidence": {
         "dates": "116/01/09~116/01/09",
@@ -519,7 +519,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/0cb716ca4fbe4bf19f29c49b9c61e0b1",
       "firstSeenAt": "2026-11-04T01:26:39.601Z",
-      "lastUpdatedAt": "2026-12-01T02:28:06.138Z",
+      "lastUpdatedAt": "2026-12-02T02:54:15.754Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "116/01/06~116/06/24",
@@ -671,7 +671,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/1f57e85c64394001893ce3c9c22cc04e",
       "firstSeenAt": "2026-11-04T01:26:39.602Z",
-      "lastUpdatedAt": "2026-12-01T02:28:06.483Z",
+      "lastUpdatedAt": "2026-12-02T02:54:16.248Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "116/01/05~116/12/22",
@@ -892,7 +892,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/51d7a24d16b440b484ae0728d124fc99",
       "firstSeenAt": "2026-11-12T20:01:59.231Z",
-      "lastUpdatedAt": "2026-12-01T02:28:06.834Z",
+      "lastUpdatedAt": "2026-12-02T02:54:16.557Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "116/01/01~116/12/31",
@@ -1103,7 +1103,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/526a8248852941daa589f1487c3ea34e",
       "firstSeenAt": "2026-11-27T08:44:24.911Z",
-      "lastUpdatedAt": "2026-12-01T02:28:07.173Z",
+      "lastUpdatedAt": "2026-12-02T02:54:16.896Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "115/12/31~115/12/31",
@@ -1162,7 +1162,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/8eea335f173f4f059d0ff16c3864ecaa",
       "firstSeenAt": "2026-11-30T08:37:35.535Z",
-      "lastUpdatedAt": "2026-12-01T02:28:07.981Z",
+      "lastUpdatedAt": "2026-12-02T02:54:17.250Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "115/12/29~115/12/29",
@@ -1182,6 +1182,65 @@
           "category": "專業課程",
           "topicTag": "",
           "creditPoints": 0.8
+        }
+      ]
+    },
+    {
+      "courseId": "7b9c3a0e84b79a766fbe4b06",
+      "sourceId": "tshp-continuing-education",
+      "sourceRecordId": "91340771fe0e49d282068463b2029ac7",
+      "title": "從國際指引看鎮靜安眠藥品之安全使用暨管理規範",
+      "category": "專業課程",
+      "topicTag": "",
+      "creditPoints": 1.2,
+      "creditCategories": [
+        {
+          "category": "專業課程",
+          "points": 1.2,
+          "evidence": "公開課程表逐節學員積分"
+        }
+      ],
+      "creditStatus": "臨床藥學會公開清單所列積分",
+      "creditApprovalStatus": "已核定",
+      "deliveryMode": "實體",
+      "region": "未提供",
+      "venue": "實體地點：台南市佳里區佳興里佳里興606號 奇美醫療財團法人佳里奇美醫院A81會議室;",
+      "startAt": "2026-12-27T16:00:00.000Z",
+      "endAt": "2026-12-27T16:00:00.000Z",
+      "datePrecision": "date",
+      "publishedAt": "",
+      "registrationDeadline": "",
+      "registrationUrl": "",
+      "registrationStatus": "公告開放報名，請查資格",
+      "fee": null,
+      "seatsTotal": null,
+      "seatsRemaining": null,
+      "rareStatus": "一般課程",
+      "rareReason": "未命中議題關鍵字",
+      "organizer": "奇美醫療財團法人佳里奇美醫院",
+      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
+      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/91340771fe0e49d282068463b2029ac7",
+      "firstSeenAt": "2026-12-02T02:54:09.197Z",
+      "lastUpdatedAt": "2026-12-02T02:54:17.597Z",
+      "notes": "積分為整個活動合計；各節課時間與積分請見原公告。",
+      "evidence": {
+        "dates": "115/12/28~115/12/28",
+        "credits": "藥師執照繼續教育：1.2 積分",
+        "approval": "臨藥 繼 字第1151206號",
+        "registration": "開放報名，說明：科內報名"
+      },
+      "dataQuality": {
+        "status": "verified",
+        "issues": []
+      },
+      "sessions": [
+        {
+          "title": "從國際指引看鎮靜安眠藥品之安全使用暨管理規範",
+          "startAt": "2026-12-28T05:00:00.000Z",
+          "endAt": "2026-12-28T06:00:00.000Z",
+          "category": "專業課程",
+          "topicTag": "",
+          "creditPoints": 1.2
         }
       ]
     },
@@ -1221,7 +1280,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/c8ecbda33229481e9231bac706246b8c",
       "firstSeenAt": "2026-11-30T08:37:35.535Z",
-      "lastUpdatedAt": "2026-12-01T02:28:08.232Z",
+      "lastUpdatedAt": "2026-12-02T02:54:19.125Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "115/12/23~115/12/30",
@@ -1317,7 +1376,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/c07aaab27f004d4db4c027afbf8b26a3",
       "firstSeenAt": "2026-11-12T20:01:59.231Z",
-      "lastUpdatedAt": "2026-12-01T02:28:08.604Z",
+      "lastUpdatedAt": "2026-12-02T02:54:19.623Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
       "evidence": {
         "dates": "115/12/20~116/01/17",
@@ -1448,7 +1507,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/6471ffab408b4a9d8cb3bb1ccc680137",
       "firstSeenAt": "2026-11-27T08:44:24.911Z",
-      "lastUpdatedAt": "2026-12-01T02:28:09.686Z",
+      "lastUpdatedAt": "2026-12-02T02:54:20.927Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。",
       "evidence": {
         "dates": "115/12/20~115/12/20",
@@ -1515,7 +1574,7 @@
       "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
       "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/7db5cc6e62b84825b6ab7c8c6687893a",
       "firstSeenAt": "2026-11-27T08:44:24.912Z",
-      "lastUpdatedAt": "2026-12-01T02:28:10.212Z",
+      "lastUpdatedAt": "2026-12-02T02:54:22.092Z",
       "notes": "積分為整個活動合計；各節課時間與積分請見原公告。",
       "evidence": {
         "dates": "115/12/19~115/12/19",
@@ -1615,8 +1674,13 @@
         "registration": "開放報名，說明：請至本會教育資源平台https://learning.tdrf.org.tw 報名"
       },
       "dataQuality": {
-        "status": "verified",
-        "issues": []
+        "status": "needs_review",
+        "issues": [
+          "積分類別尚未確認",
+          "藥師積分核定狀態尚未確認",
+          "本次未擷取詳情，仍需確認分類與報名",
+          "本次詳情未更新，保留上次已擷取欄位"
+        ]
       },
       "sessions": [
         {
@@ -2355,6 +2419,137 @@
       ]
     },
     {
+      "courseId": "85cf706485e4b38a0ac750bb",
+      "sourceId": "tshp-continuing-education",
+      "sourceRecordId": "15fe8e4ef65b4852a71b8db9ddea1dbb",
+      "title": "115年12月臨床藥學會南區雙月會-師資培育研討會",
+      "category": "專業倫理／專業課程",
+      "topicTag": "性別議題／專業倫理",
+      "creditPoints": 4.2,
+      "creditCategories": [
+        {
+          "category": "專業倫理",
+          "points": 1.4,
+          "evidence": "公開課程表逐節學員積分"
+        },
+        {
+          "category": "專業課程",
+          "points": 2.8,
+          "evidence": "公開課程表逐節學員積分"
+        }
+      ],
+      "creditStatus": "臨床藥學會公開清單所列積分",
+      "creditApprovalStatus": "已核定",
+      "deliveryMode": "實體",
+      "region": "未提供",
+      "venue": "實體地點：807高雄市三民區自由一路100號(啟川大樓第二講堂);",
+      "startAt": "2026-12-11T16:00:00.000Z",
+      "endAt": "2026-12-11T16:00:00.000Z",
+      "datePrecision": "date",
+      "publishedAt": "",
+      "registrationDeadline": "",
+      "registrationUrl": "",
+      "registrationStatus": "公告開放報名，請查資格",
+      "fee": null,
+      "seatsTotal": null,
+      "seatsRemaining": null,
+      "rareStatus": "稀有學分",
+      "rareReason": "議題關鍵字：性別議題、專業倫理；不代表核定積分",
+      "organizer": "財團法人私立高雄醫學大學附設中和紀念醫院",
+      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
+      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/15fe8e4ef65b4852a71b8db9ddea1dbb",
+      "firstSeenAt": "2026-11-04T01:26:39.603Z",
+      "lastUpdatedAt": "2026-11-24T22:32:49.938Z",
+      "notes": "積分為整個活動合計；各節課時間與積分請見原公告。",
+      "evidence": {
+        "dates": "115/12/12~115/12/12",
+        "credits": "藥師執照繼續教育：4.2 積分",
+        "approval": "臨藥 繼 字第1150937號",
+        "registration": "開放報名，說明："
+      },
+      "dataQuality": {
+        "status": "needs_review",
+        "issues": [
+          "積分類別尚未確認",
+          "藥師積分核定狀態尚未確認",
+          "本次未擷取詳情，仍需確認分類與報名",
+          "本次詳情未更新，保留上次已擷取欄位"
+        ]
+      },
+      "sessions": [
+        {
+          "title": "共創性別友善職場－守護線上／線下的你我他",
+          "startAt": "2026-12-12T05:30:00.000Z",
+          "endAt": "2026-12-12T06:40:00.000Z",
+          "category": "專業倫理",
+          "topicTag": "性別議題",
+          "creditPoints": 1.4
+        },
+        {
+          "title": "Claude AI於數據分析與醫學教育之應用",
+          "startAt": "2026-12-12T06:45:00.000Z",
+          "endAt": "2026-12-12T07:55:00.000Z",
+          "category": "專業課程",
+          "topicTag": "",
+          "creditPoints": 1.4
+        },
+        {
+          "title": "快樂於轉念之間-談激勵與紓壓",
+          "startAt": "2026-12-12T08:00:00.000Z",
+          "endAt": "2026-12-12T09:10:00.000Z",
+          "category": "專業課程",
+          "topicTag": "",
+          "creditPoints": 1.4
+        }
+      ]
+    },
+    {
+      "courseId": "64393b62d9b3c607a4775cb5",
+      "sourceId": "tshp-continuing-education",
+      "sourceRecordId": "c785a7f1174a462f81e3b53008465c77",
+      "title": "癌症疼痛與疲憊跨域管理策略研討會",
+      "category": "未確認",
+      "topicTag": "",
+      "creditPoints": 4.4,
+      "creditCategories": [],
+      "creditStatus": "臨床藥學會公開清單所列積分",
+      "creditApprovalStatus": "未提供",
+      "deliveryMode": "未提供",
+      "region": "未提供",
+      "venue": "",
+      "startAt": "2026-12-11T16:00:00.000Z",
+      "endAt": "2026-12-11T16:00:00.000Z",
+      "datePrecision": "date",
+      "publishedAt": "",
+      "registrationDeadline": "",
+      "registrationUrl": "",
+      "registrationStatus": "未提供",
+      "fee": null,
+      "seatsTotal": null,
+      "seatsRemaining": null,
+      "rareStatus": "一般課程",
+      "rareReason": "未命中議題關鍵字",
+      "organizer": "台灣癌症安寧緩和醫學會",
+      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
+      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/c785a7f1174a462f81e3b53008465c77",
+      "firstSeenAt": "2026-11-25T08:46:02.770Z",
+      "lastUpdatedAt": "2026-11-25T08:46:02.770Z",
+      "notes": "清單積分為活動總數；多節課請查原公告，不代表全部節次均可報名。",
+      "evidence": {
+        "dates": "115/12/12~115/12/12",
+        "credits": "藥師執照繼續教育：4.4 積分"
+      },
+      "dataQuality": {
+        "status": "needs_review",
+        "issues": [
+          "積分類別尚未確認",
+          "藥師積分核定狀態尚未確認",
+          "本次未擷取詳情，仍需確認分類與報名",
+          "本次詳情未更新，保留上次已擷取欄位"
+        ]
+      }
+    },
+    {
       "courseId": "c9dfd8f7d25dd21e1fc2178e",
       "sourceId": "tshp-continuing-education",
       "sourceRecordId": "94b09a65d68c4d719aeb60b9702982d1",
@@ -2465,137 +2660,6 @@
       }
     },
     {
-      "courseId": "64393b62d9b3c607a4775cb5",
-      "sourceId": "tshp-continuing-education",
-      "sourceRecordId": "c785a7f1174a462f81e3b53008465c77",
-      "title": "癌症疼痛與疲憊跨域管理策略研討會",
-      "category": "未確認",
-      "topicTag": "",
-      "creditPoints": 4.4,
-      "creditCategories": [],
-      "creditStatus": "臨床藥學會公開清單所列積分",
-      "creditApprovalStatus": "未提供",
-      "deliveryMode": "未提供",
-      "region": "未提供",
-      "venue": "",
-      "startAt": "2026-12-11T16:00:00.000Z",
-      "endAt": "2026-12-11T16:00:00.000Z",
-      "datePrecision": "date",
-      "publishedAt": "",
-      "registrationDeadline": "",
-      "registrationUrl": "",
-      "registrationStatus": "未提供",
-      "fee": null,
-      "seatsTotal": null,
-      "seatsRemaining": null,
-      "rareStatus": "一般課程",
-      "rareReason": "未命中議題關鍵字",
-      "organizer": "台灣癌症安寧緩和醫學會",
-      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
-      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/c785a7f1174a462f81e3b53008465c77",
-      "firstSeenAt": "2026-11-25T08:46:02.770Z",
-      "lastUpdatedAt": "2026-11-25T08:46:02.770Z",
-      "notes": "清單積分為活動總數；多節課請查原公告，不代表全部節次均可報名。",
-      "evidence": {
-        "dates": "115/12/12~115/12/12",
-        "credits": "藥師執照繼續教育：4.4 積分"
-      },
-      "dataQuality": {
-        "status": "needs_review",
-        "issues": [
-          "積分類別尚未確認",
-          "藥師積分核定狀態尚未確認",
-          "本次未擷取詳情，仍需確認分類與報名",
-          "本次詳情未更新，保留上次已擷取欄位"
-        ]
-      }
-    },
-    {
-      "courseId": "85cf706485e4b38a0ac750bb",
-      "sourceId": "tshp-continuing-education",
-      "sourceRecordId": "15fe8e4ef65b4852a71b8db9ddea1dbb",
-      "title": "115年12月臨床藥學會南區雙月會-師資培育研討會",
-      "category": "專業倫理／專業課程",
-      "topicTag": "性別議題／專業倫理",
-      "creditPoints": 4.2,
-      "creditCategories": [
-        {
-          "category": "專業倫理",
-          "points": 1.4,
-          "evidence": "公開課程表逐節學員積分"
-        },
-        {
-          "category": "專業課程",
-          "points": 2.8,
-          "evidence": "公開課程表逐節學員積分"
-        }
-      ],
-      "creditStatus": "臨床藥學會公開清單所列積分",
-      "creditApprovalStatus": "已核定",
-      "deliveryMode": "實體",
-      "region": "未提供",
-      "venue": "實體地點：807高雄市三民區自由一路100號(啟川大樓第二講堂);",
-      "startAt": "2026-12-11T16:00:00.000Z",
-      "endAt": "2026-12-11T16:00:00.000Z",
-      "datePrecision": "date",
-      "publishedAt": "",
-      "registrationDeadline": "",
-      "registrationUrl": "",
-      "registrationStatus": "公告開放報名，請查資格",
-      "fee": null,
-      "seatsTotal": null,
-      "seatsRemaining": null,
-      "rareStatus": "稀有學分",
-      "rareReason": "議題關鍵字：性別議題、專業倫理；不代表核定積分",
-      "organizer": "財團法人私立高雄醫學大學附設中和紀念醫院",
-      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
-      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/15fe8e4ef65b4852a71b8db9ddea1dbb",
-      "firstSeenAt": "2026-11-04T01:26:39.603Z",
-      "lastUpdatedAt": "2026-11-24T22:32:49.938Z",
-      "notes": "積分為整個活動合計；各節課時間與積分請見原公告。",
-      "evidence": {
-        "dates": "115/12/12~115/12/12",
-        "credits": "藥師執照繼續教育：4.2 積分",
-        "approval": "臨藥 繼 字第1150937號",
-        "registration": "開放報名，說明："
-      },
-      "dataQuality": {
-        "status": "needs_review",
-        "issues": [
-          "積分類別尚未確認",
-          "藥師積分核定狀態尚未確認",
-          "本次未擷取詳情，仍需確認分類與報名",
-          "本次詳情未更新，保留上次已擷取欄位"
-        ]
-      },
-      "sessions": [
-        {
-          "title": "共創性別友善職場－守護線上／線下的你我他",
-          "startAt": "2026-12-12T05:30:00.000Z",
-          "endAt": "2026-12-12T06:40:00.000Z",
-          "category": "專業倫理",
-          "topicTag": "性別議題",
-          "creditPoints": 1.4
-        },
-        {
-          "title": "Claude AI於數據分析與醫學教育之應用",
-          "startAt": "2026-12-12T06:45:00.000Z",
-          "endAt": "2026-12-12T07:55:00.000Z",
-          "category": "專業課程",
-          "topicTag": "",
-          "creditPoints": 1.4
-        },
-        {
-          "title": "快樂於轉念之間-談激勵與紓壓",
-          "startAt": "2026-12-12T08:00:00.000Z",
-          "endAt": "2026-12-12T09:10:00.000Z",
-          "category": "專業課程",
-          "topicTag": "",
-          "creditPoints": 1.4
-        }
-      ]
-    },
-    {
       "courseId": "fcd54fb334f0435082345a56",
       "sourceId": "tshp-continuing-education",
       "sourceRecordId": "1db0e454570d4ae9a45377f64aa518a1",
@@ -2688,6 +2752,70 @@
       }
     },
     {
+      "courseId": "4011657a1c1a1306422a0bcd",
+      "sourceId": "tshp-continuing-education",
+      "sourceRecordId": "0660177f0d31420db41b0c9a0406424a",
+      "title": "從生醫加速器到AI認知刺激療法：以Biodesign概念推動失智診療升級",
+      "category": "專業課程",
+      "topicTag": "",
+      "creditPoints": 1.2,
+      "creditCategories": [
+        {
+          "category": "專業課程",
+          "points": 1.2,
+          "evidence": "公開課程表逐節學員積分"
+        }
+      ],
+      "creditStatus": "臨床藥學會公開清單所列積分",
+      "creditApprovalStatus": "已核定",
+      "deliveryMode": "實體",
+      "region": "未提供",
+      "venue": "實體地點：11樓國際會議廳;",
+      "startAt": "2026-12-09T16:00:00.000Z",
+      "endAt": "2026-12-09T16:00:00.000Z",
+      "datePrecision": "date",
+      "publishedAt": "",
+      "registrationDeadline": "",
+      "registrationUrl": "",
+      "registrationStatus": "不開放報名",
+      "fee": null,
+      "seatsTotal": null,
+      "seatsRemaining": null,
+      "rareStatus": "一般課程",
+      "rareReason": "未命中議題關鍵字",
+      "organizer": "臺南市立安南醫院-委託中國醫藥大學興建經營",
+      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
+      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/0660177f0d31420db41b0c9a0406424a",
+      "firstSeenAt": "2026-11-04T01:26:39.604Z",
+      "lastUpdatedAt": "2026-11-19T20:44:48.559Z",
+      "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
+      "evidence": {
+        "dates": "115/12/10~115/12/10",
+        "credits": "藥師執照繼續教育：1.2 積分",
+        "approval": "臨藥 繼 字第1151120號",
+        "registration": "不開放報名，說明："
+      },
+      "dataQuality": {
+        "status": "needs_review",
+        "issues": [
+          "積分類別尚未確認",
+          "藥師積分核定狀態尚未確認",
+          "本次未擷取詳情，仍需確認分類與報名",
+          "本次詳情未更新，保留上次已擷取欄位"
+        ]
+      },
+      "sessions": [
+        {
+          "title": "生醫創業實戰經驗分享",
+          "startAt": "2026-12-09T23:30:00.000Z",
+          "endAt": "2026-12-10T00:30:00.000Z",
+          "category": "專業課程",
+          "topicTag": "",
+          "creditPoints": 1.2
+        }
+      ]
+    },
+    {
       "courseId": "e374a392c7eaeff37d6ab9e6",
       "sourceId": "tshp-continuing-education",
       "sourceRecordId": "fc9e301e232d4c10a16a5e54db2a3bd0",
@@ -2768,116 +2896,6 @@
       ]
     },
     {
-      "courseId": "4011657a1c1a1306422a0bcd",
-      "sourceId": "tshp-continuing-education",
-      "sourceRecordId": "0660177f0d31420db41b0c9a0406424a",
-      "title": "從生醫加速器到AI認知刺激療法：以Biodesign概念推動失智診療升級",
-      "category": "專業課程",
-      "topicTag": "",
-      "creditPoints": 1.2,
-      "creditCategories": [
-        {
-          "category": "專業課程",
-          "points": 1.2,
-          "evidence": "公開課程表逐節學員積分"
-        }
-      ],
-      "creditStatus": "臨床藥學會公開清單所列積分",
-      "creditApprovalStatus": "已核定",
-      "deliveryMode": "實體",
-      "region": "未提供",
-      "venue": "實體地點：11樓國際會議廳;",
-      "startAt": "2026-12-09T16:00:00.000Z",
-      "endAt": "2026-12-09T16:00:00.000Z",
-      "datePrecision": "date",
-      "publishedAt": "",
-      "registrationDeadline": "",
-      "registrationUrl": "",
-      "registrationStatus": "不開放報名",
-      "fee": null,
-      "seatsTotal": null,
-      "seatsRemaining": null,
-      "rareStatus": "一般課程",
-      "rareReason": "未命中議題關鍵字",
-      "organizer": "臺南市立安南醫院-委託中國醫藥大學興建經營",
-      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
-      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/0660177f0d31420db41b0c9a0406424a",
-      "firstSeenAt": "2026-11-04T01:26:39.604Z",
-      "lastUpdatedAt": "2026-11-19T20:44:48.559Z",
-      "notes": "積分為整個活動合計；各節課時間與積分請見原公告。 本活動不開放對外報名。",
-      "evidence": {
-        "dates": "115/12/10~115/12/10",
-        "credits": "藥師執照繼續教育：1.2 積分",
-        "approval": "臨藥 繼 字第1151120號",
-        "registration": "不開放報名，說明："
-      },
-      "dataQuality": {
-        "status": "needs_review",
-        "issues": [
-          "積分類別尚未確認",
-          "藥師積分核定狀態尚未確認",
-          "本次未擷取詳情，仍需確認分類與報名",
-          "本次詳情未更新，保留上次已擷取欄位"
-        ]
-      },
-      "sessions": [
-        {
-          "title": "生醫創業實戰經驗分享",
-          "startAt": "2026-12-09T23:30:00.000Z",
-          "endAt": "2026-12-10T00:30:00.000Z",
-          "category": "專業課程",
-          "topicTag": "",
-          "creditPoints": 1.2
-        }
-      ]
-    },
-    {
-      "courseId": "65b4beb0b85a01805eb264b1",
-      "sourceId": "tshp-continuing-education",
-      "sourceRecordId": "baf36e6835ed4612a0c72ee54e40e1ea",
-      "title": "2026年藥廠GMP主題論壇-「變更管制」與「委託活動管理與品質協議」<中區>",
-      "category": "未確認",
-      "topicTag": "",
-      "creditPoints": 7.2,
-      "creditCategories": [],
-      "creditStatus": "臨床藥學會公開清單所列積分",
-      "creditApprovalStatus": "未提供",
-      "deliveryMode": "未提供",
-      "region": "未提供",
-      "venue": "",
-      "startAt": "2026-12-09T16:00:00.000Z",
-      "endAt": "2026-12-09T16:00:00.000Z",
-      "datePrecision": "date",
-      "publishedAt": "",
-      "registrationDeadline": "",
-      "registrationUrl": "",
-      "registrationStatus": "未提供",
-      "fee": null,
-      "seatsTotal": null,
-      "seatsRemaining": null,
-      "rareStatus": "一般課程",
-      "rareReason": "未命中議題關鍵字",
-      "organizer": "財團法人醫藥工業技術發展中心",
-      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
-      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/baf36e6835ed4612a0c72ee54e40e1ea",
-      "firstSeenAt": "2026-11-25T08:46:02.772Z",
-      "lastUpdatedAt": "2026-11-25T08:46:02.772Z",
-      "notes": "清單積分為活動總數；多節課請查原公告，不代表全部節次均可報名。",
-      "evidence": {
-        "dates": "115/12/10~115/12/10",
-        "credits": "藥師執照繼續教育：7.2 積分"
-      },
-      "dataQuality": {
-        "status": "needs_review",
-        "issues": [
-          "積分類別尚未確認",
-          "藥師積分核定狀態尚未確認",
-          "本次未擷取詳情，仍需確認分類與報名",
-          "本次詳情未更新，保留上次已擷取欄位"
-        ]
-      }
-    },
-    {
       "courseId": "dfc22c05da63a38a2e32b0f4",
       "sourceId": "tshp-continuing-education",
       "sourceRecordId": "f5cb56737a7a4d2c83d6f066832003fd",
@@ -2948,6 +2966,52 @@
           "creditPoints": 1
         }
       ]
+    },
+    {
+      "courseId": "65b4beb0b85a01805eb264b1",
+      "sourceId": "tshp-continuing-education",
+      "sourceRecordId": "baf36e6835ed4612a0c72ee54e40e1ea",
+      "title": "2026年藥廠GMP主題論壇-「變更管制」與「委託活動管理與品質協議」<中區>",
+      "category": "未確認",
+      "topicTag": "",
+      "creditPoints": 7.2,
+      "creditCategories": [],
+      "creditStatus": "臨床藥學會公開清單所列積分",
+      "creditApprovalStatus": "未提供",
+      "deliveryMode": "未提供",
+      "region": "未提供",
+      "venue": "",
+      "startAt": "2026-12-09T16:00:00.000Z",
+      "endAt": "2026-12-09T16:00:00.000Z",
+      "datePrecision": "date",
+      "publishedAt": "",
+      "registrationDeadline": "",
+      "registrationUrl": "",
+      "registrationStatus": "未提供",
+      "fee": null,
+      "seatsTotal": null,
+      "seatsRemaining": null,
+      "rareStatus": "一般課程",
+      "rareReason": "未命中議題關鍵字",
+      "organizer": "財團法人醫藥工業技術發展中心",
+      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
+      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/baf36e6835ed4612a0c72ee54e40e1ea",
+      "firstSeenAt": "2026-11-25T08:46:02.772Z",
+      "lastUpdatedAt": "2026-11-25T08:46:02.772Z",
+      "notes": "清單積分為活動總數；多節課請查原公告，不代表全部節次均可報名。",
+      "evidence": {
+        "dates": "115/12/10~115/12/10",
+        "credits": "藥師執照繼續教育：7.2 積分"
+      },
+      "dataQuality": {
+        "status": "needs_review",
+        "issues": [
+          "積分類別尚未確認",
+          "藥師積分核定狀態尚未確認",
+          "本次未擷取詳情，仍需確認分類與報名",
+          "本次詳情未更新，保留上次已擷取欄位"
+        ]
+      }
     },
     {
       "courseId": "fe53d8d7daf48cf239182ec0",
@@ -4688,52 +4752,6 @@
       }
     },
     {
-      "courseId": "0546e08dde53ce5b6933d36c",
-      "sourceId": "tshp-continuing-education",
-      "sourceRecordId": "9b92423f56cb4289be697af4925d59ea",
-      "title": "專家開講_臨床營養系列講座(1)線上直播課程",
-      "category": "未確認",
-      "topicTag": "",
-      "creditPoints": 1.2,
-      "creditCategories": [],
-      "creditStatus": "臨床藥學會公開清單所列積分",
-      "creditApprovalStatus": "未提供",
-      "deliveryMode": "未提供",
-      "region": "未提供",
-      "venue": "",
-      "startAt": "2026-11-27T16:00:00.000Z",
-      "endAt": "2026-11-27T16:00:00.000Z",
-      "datePrecision": "date",
-      "publishedAt": "",
-      "registrationDeadline": "",
-      "registrationUrl": "",
-      "registrationStatus": "未提供",
-      "fee": null,
-      "seatsTotal": null,
-      "seatsRemaining": null,
-      "rareStatus": "一般課程",
-      "rareReason": "未命中議題關鍵字",
-      "organizer": "台灣靜脈暨腸道營養醫學會",
-      "sourceName": "臺灣臨床藥學會－藥師執照繼續教育",
-      "sourceUrl": "https://www.tshp.org.tw/ehc-tshp/s/w/edu/scheduleInfo1/schedule/9b92423f56cb4289be697af4925d59ea",
-      "firstSeenAt": "2026-11-30T08:37:36.555Z",
-      "lastUpdatedAt": "2026-11-30T08:37:36.555Z",
-      "notes": "清單積分為活動總數；多節課請查原公告，不代表全部節次均可報名。",
-      "evidence": {
-        "dates": "115/11/28~115/11/28",
-        "credits": "藥師執照繼續教育：1.2 積分"
-      },
-      "dataQuality": {
-        "status": "needs_review",
-        "issues": [
-          "積分類別尚未確認",
-          "藥師積分核定狀態尚未確認",
-          "本次未擷取詳情，仍需確認分類與報名",
-          "本次詳情未更新，保留上次已擷取欄位"
-        ]
-      }
-    },
-    {
       "courseId": "413ab5fea6ece1303e5d8a0f",
       "sourceId": "gtpa-pharmacists",
       "sourceRecordId": "",
@@ -4769,7 +4787,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=5930&index=3",
       "firstSeenAt": "2026-11-05T06:57:02.810Z",
-      "lastUpdatedAt": "2026-12-01T02:28:12.626Z",
+      "lastUpdatedAt": "2026-12-02T02:54:23.612Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-10-08 重要會務提醒(繼續教育公告)115年10月31日(六)，專業課程6學分學術演講-實體課程，限額40人額滿即止，請參閱。",
@@ -4812,7 +4830,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=6079&index=3",
       "firstSeenAt": "2026-11-27T08:44:31.840Z",
-      "lastUpdatedAt": "2026-12-01T02:28:12.825Z",
+      "lastUpdatedAt": "2026-12-02T02:54:24.008Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-11-24 轉知，為提升本市業者食藥及化粧品衛生法規專業知能，於115年11月30日(一)辦理「食品與藥粧廣告法規」教育訓練，請參閱。"
@@ -4856,7 +4874,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=6021&index=6",
       "firstSeenAt": "2026-11-27T08:44:31.840Z",
-      "lastUpdatedAt": "2026-12-01T02:28:13.180Z",
+      "lastUpdatedAt": "2026-12-02T02:54:24.401Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-11-06 轉知，有關國立成功大學與成大研究基金會(知識管理服務中心)將於115年12月1日至115年12月2日合辦醫療器材技術人員繼續教育訓練課程(臺北實體/線上同步)，請參閱。"
@@ -4900,7 +4918,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=6094&index=2",
       "firstSeenAt": "2026-11-30T08:37:43.207Z",
-      "lastUpdatedAt": "2026-12-01T02:28:13.528Z",
+      "lastUpdatedAt": "2026-12-02T02:54:24.771Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-11-26 【全聯會-訊息轉知】財團法人生技醫療科技政策研究中心將於115年12月3日至4日假南港展覽館1館4樓大會主舞台舉辦「2026全球醫藥韌性國際研討會」，請參閱。"
@@ -4944,7 +4962,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=6034&index=4",
       "firstSeenAt": "2026-11-30T08:37:43.207Z",
-      "lastUpdatedAt": "2026-12-01T02:28:13.884Z",
+      "lastUpdatedAt": "2026-12-02T02:54:25.143Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-11-09 轉知，臺北榮民總醫院於115年11月10日下午舉辦「藥物基因體學與精準處方-從實證研究到臨床應用的橋接」線上直播研討會，請參閱。"
@@ -4988,7 +5006,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=6019&index=5",
       "firstSeenAt": "2026-11-30T08:37:43.207Z",
-      "lastUpdatedAt": "2026-12-01T02:28:14.222Z",
+      "lastUpdatedAt": "2026-12-02T02:54:25.524Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-11-05 轉知，本院藥學部將於115年11月10日下午舉辦「藥物基因體學與精準處方－從實證研究到臨床應用的橋接」線上直播研討會，請參閱。"
@@ -5032,7 +5050,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=5881&index=8",
       "firstSeenAt": "2026-11-30T08:37:43.207Z",
-      "lastUpdatedAt": "2026-12-01T02:28:14.570Z",
+      "lastUpdatedAt": "2026-12-02T02:54:25.899Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-10-07 轉知，臺灣遠距藥事照護協會於民國115年11月14日(週六)及15日(週日)舉行第六梯次「AI高效工作仿:打造醫療數位效率生產線(初階)」實體持續教育課程，請參閱。"
@@ -5076,7 +5094,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=5864&index=9",
       "firstSeenAt": "2026-11-30T08:37:43.207Z",
-      "lastUpdatedAt": "2026-12-01T02:28:14.924Z",
+      "lastUpdatedAt": "2026-12-02T02:54:26.267Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "2026-09-24 轉知，【藥師公會全聯會 開課資訊】-「緊急避孕與生殖健康藥事服務專業訓練課程」，請參閱。"
@@ -5120,7 +5138,7 @@
       "sourceName": "臺中市大臺中藥師公會",
       "sourceUrl": "https://www.gtpa.org.tw/index.php?option=module&lang=cht&task=pageinfo&id=5860&index=10",
       "firstSeenAt": "2026-11-30T08:37:43.207Z",
-      "lastUpdatedAt": "2026-12-01T02:28:15.281Z",
+      "lastUpdatedAt": "2026-12-02T02:54:26.649Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115年10月03日(六) 09:00-16:15"
@@ -5164,7 +5182,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/08/05/115-08-09%e7%a4%be%e5%8d%80%e8%97%a5%e5%b1%80%e7%b9%bc%e7%ba%8c%e6%95%99%e8%82%b2%e4%ba%8c_%e8%ac%9b%e7%be%a9%e4%b8%8b%e8%bc%89/",
       "firstSeenAt": "2026-11-03T19:33:33.726Z",
-      "lastUpdatedAt": "2026-12-01T02:28:17.794Z",
+      "lastUpdatedAt": "2026-12-02T02:54:29.940Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115/8/9(日)"
@@ -5208,7 +5226,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/07/14/115%e5%b9%b4%e5%ba%a6%e7%a4%be%e5%8d%80%e8%97%a5%e5%b1%80%e7%b9%bc%e7%ba%8c%e6%95%99%e8%82%b2%e4%ba%8c_%e2%98%85%e4%b8%8a%e8%aa%b2%e9%80%9a%e7%9f%a5%e2%98%85/",
       "firstSeenAt": "2026-11-03T19:33:33.726Z",
-      "lastUpdatedAt": "2026-12-01T02:28:18.201Z",
+      "lastUpdatedAt": "2026-12-02T02:54:30.867Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115/8/9(日)"
@@ -5252,7 +5270,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/06/17/115-07-25-07-26%e6%9c%ac%e6%9c%83%e8%97%a5%e4%ba%8b%e6%95%99%e8%82%b2%e8%a6%8f%e5%8a%83%e5%a7%94%e5%93%a1%e6%9c%83%e8%be%a6%e7%90%86%e3%80%90115%e5%b9%b4%e5%ba%a6%e7%ac%ac%e4%b8%80%e6%9c%9f%e7%b9%bc/",
       "firstSeenAt": "2026-11-03T19:33:33.726Z",
-      "lastUpdatedAt": "2026-12-01T02:28:18.580Z",
+      "lastUpdatedAt": "2026-12-02T02:54:31.516Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115.07.25-07.26本會藥事教育規劃委員會辦理【115年度第一期繼續教育課程】，敬請踴躍"
@@ -5296,7 +5314,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/05/05/115-05-24-%e5%be%9e%e5%bf%83%e5%87%ba%e7%99%bc%e7%9a%84%e9%86%ab%e7%99%82%e5%af%a6%e5%8b%99%ef%bc%9a%e5%bf%83%e7%90%86%e5%81%a5%e5%ba%b7%e8%88%87%e7%85%a7%e8%ad%b7%e5%9f%b9%e8%a8%93%e8%aa%b2%e7%a8%8b_/",
       "firstSeenAt": "2026-11-03T19:33:33.726Z",
-      "lastUpdatedAt": "2026-12-01T02:28:18.958Z",
+      "lastUpdatedAt": "2026-12-02T02:54:32.139Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115.05.24-從心出發的醫療實務：心理健康與照護培訓課程_上課通知"
@@ -5340,7 +5358,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/03/05/115-03-08%e8%a8%ba%e6%89%80%e8%97%a5%e5%b8%ab%e7%b9%bc%e7%ba%8c%e6%95%99%e8%82%b2%e4%ba%8c%e8%ac%9b%e7%be%a9%e4%b8%8b%e8%bc%89/",
       "firstSeenAt": "2026-11-03T19:33:33.726Z",
-      "lastUpdatedAt": "2026-12-01T02:28:19.404Z",
+      "lastUpdatedAt": "2026-12-02T02:54:33.040Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115/3/8(日)"
@@ -5384,7 +5402,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/02/09/115-03-22-115%e5%b9%b4%e5%ba%a6%e4%b8%ad%e8%97%a5%e5%9f%ba%e7%a4%8e%e5%af%a6%e4%bd%9c%e8%aa%b2%e7%a8%8b%ef%bc%88%e4%b8%80%ef%bc%89/",
       "firstSeenAt": "2026-11-03T19:33:33.727Z",
-      "lastUpdatedAt": "2026-12-01T02:28:19.807Z",
+      "lastUpdatedAt": "2026-12-02T02:54:33.629Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115.03.22-115年度中藥基礎實作課程（一）"
@@ -5428,7 +5446,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/02/09/115-03-08_%e3%80%8c%e8%97%a5%e5%b8%ab%e5%b0%88%e6%a5%ad%e6%96%b0%e5%83%b9%e5%80%bc%e8%88%87%e6%96%9c%e6%a7%93%e8%81%b7%e6%b6%af%e7%99%bc%e5%b1%95%e3%80%8d%e8%aa%b2%e7%a8%8b/",
       "firstSeenAt": "2026-11-03T19:33:33.727Z",
-      "lastUpdatedAt": "2026-12-01T02:28:20.234Z",
+      "lastUpdatedAt": "2026-12-02T02:54:34.197Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115.03.08_「藥師專業新價值與斜槓職涯發展」課程"
@@ -5472,7 +5490,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/02/04/115-02-0_8%e7%a4%be%e5%8d%80%e8%97%a5%e5%b1%80%e7%b9%bc%e7%ba%8c%e6%95%99%e8%82%b2%e4%b8%80_%e4%b8%8a%e8%aa%b2%e8%ac%9b%e7%be%a9/",
       "firstSeenAt": "2026-11-03T19:33:33.727Z",
-      "lastUpdatedAt": "2026-12-01T02:28:20.659Z",
+      "lastUpdatedAt": "2026-12-02T02:54:34.808Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115/2/8(日)"
@@ -5516,7 +5534,7 @@
       "sourceName": "桃園市藥師公會持續教育",
       "sourceUrl": "https://www.pharmacist.org.tw/2026/01/16/115%e5%b9%b4%e5%ba%a6%e6%a1%83%e5%9c%92%e5%b8%82%e8%a8%ba%e6%89%80%e8%97%a5%e5%b8%ab%e7%b9%bc%e7%ba%8c%e6%95%99%e8%82%b2%e8%aa%b2%e7%a8%8b%ef%bc%88%e4%b8%80%ef%bc%89_%e8%ac%9b%e7%be%a9%e4%b8%8b/",
       "firstSeenAt": "2026-11-03T19:33:33.727Z",
-      "lastUpdatedAt": "2026-12-01T02:28:21.056Z",
+      "lastUpdatedAt": "2026-12-02T02:54:35.355Z",
       "notes": "摘要欄位依主辦公告擷取；報名資格及正式採認請查原文。",
       "evidence": {
         "dates": "115/1/18(日)"
@@ -5832,7 +5850,7 @@
       "sourceName": "臺南市南瀛藥師公會公告",
       "sourceUrl": "https://www.tainan-pharmacist.org.tw/bulletin_index.php?id=1309",
       "firstSeenAt": "2026-11-27T08:44:46.889Z",
-      "lastUpdatedAt": "2026-12-01T02:28:24.733Z",
+      "lastUpdatedAt": "2026-12-02T02:54:39.812Z",
       "notes": "課程候選；待原公告內容確認。",
       "evidence": {},
       "dataQuality": {
@@ -5876,7 +5894,7 @@
       "sourceName": "臺南市南瀛藥師公會公告",
       "sourceUrl": "https://www.tainan-pharmacist.org.tw/bulletin_index.php?id=1291",
       "firstSeenAt": "2026-11-04T01:27:02.714Z",
-      "lastUpdatedAt": "2026-12-01T02:28:24.733Z",
+      "lastUpdatedAt": "2026-12-02T02:54:39.812Z",
       "notes": "課程候選；待原公告內容確認。",
       "evidence": {},
       "dataQuality": {
@@ -6071,11 +6089,11 @@
       "maxDetails": 15,
       "updateMode": "tshp",
       "status": "partial",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
-      "lastSuccessAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
+      "lastSuccessAt": "2026-12-02T02:54:05.702Z",
       "lastError": "",
       "courseCount": 60,
-      "notes": "分頁上限 4 頁；取得 60 / 來源約 11392 筆，非完整歷史清單；本次確認前 15 筆詳情；其餘積分採清單值，分類／核定／報名待確認"
+      "notes": "分頁上限 4 頁；取得 60 / 來源約 11393 筆，非完整歷史清單；本次確認前 15 筆詳情；其餘積分採清單值，分類／核定／報名待確認"
     },
     {
       "sourceId": "gtpa-pharmacists",
@@ -6084,8 +6102,8 @@
       "url": "https://www.gtpa.org.tw/",
       "updateMode": "html",
       "status": "ok",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
-      "lastSuccessAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
+      "lastSuccessAt": "2026-12-02T02:54:05.702Z",
       "lastError": "",
       "courseCount": 9,
       "notes": "公開來源已擷取；積分與報名狀態依各筆證據"
@@ -6098,7 +6116,7 @@
       "coverage": "審查清單；不是報名清單",
       "updateMode": "taiwan_pharmacy_society",
       "status": "error",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
       "lastSuccessAt": "",
       "lastError": "HTTP 403",
       "courseCount": 0,
@@ -6111,7 +6129,7 @@
       "url": "https://www.pharm.org.tw/news/index.asp?Type=14",
       "updateMode": "html",
       "status": "error",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
       "lastSuccessAt": "",
       "lastError": "HTTP 403",
       "courseCount": 0,
@@ -6124,8 +6142,8 @@
       "url": "https://www.pharmacist.org.tw/category/%E2%9E%AA%E6%8C%81%E7%BA%8C%E6%95%99%E8%82%B2%E5%B0%88%E5%8D%80/%E4%B8%8A%E8%AA%B2%E8%B3%87%E8%A8%8A/%E5%85%AC%E6%9C%83%E6%8C%81%E7%BA%8C%E6%95%99%E8%82%B2/feed/",
       "updateMode": "rss",
       "status": "ok",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
-      "lastSuccessAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
+      "lastSuccessAt": "2026-12-02T02:54:05.702Z",
       "lastError": "",
       "courseCount": 9,
       "notes": "公開來源已擷取；積分與報名狀態依各筆證據"
@@ -6137,7 +6155,7 @@
       "url": "https://www.tccpa.org.tw/web/index.html",
       "updateMode": "html",
       "status": "error",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
       "lastSuccessAt": "2026-11-03T19:33:32.368Z",
       "lastError": "未解析到課程；保留上次資料，需檢查來源版型",
       "courseCount": 8,
@@ -6150,7 +6168,7 @@
       "url": "https://www.kpa.org.tw/",
       "updateMode": "html",
       "status": "error",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
       "lastSuccessAt": "",
       "lastError": "fetch failed",
       "courseCount": 0,
@@ -6163,8 +6181,8 @@
       "url": "https://www.tainan-pharmacist.org.tw/bulletin.php",
       "updateMode": "html",
       "status": "ok",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
-      "lastSuccessAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
+      "lastSuccessAt": "2026-12-02T02:54:05.702Z",
       "lastError": "",
       "courseCount": 2,
       "notes": "公開來源已擷取；積分與報名狀態依各筆證據"
@@ -6176,7 +6194,7 @@
       "url": "https://www.vghtpe.gov.tw/pharm/images/sg/Fpage.action?fid=19142&muid=21303",
       "updateMode": "html",
       "status": "error",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
       "lastSuccessAt": "",
       "lastError": "HTTP 403",
       "courseCount": 0,
@@ -6189,7 +6207,7 @@
       "url": "https://typg.org.tw/feed/",
       "updateMode": "rss",
       "status": "error",
-      "lastAttemptAt": "2026-12-01T02:27:59.808Z",
+      "lastAttemptAt": "2026-12-02T02:54:05.702Z",
       "lastSuccessAt": "2026-09-02T04:42:37.762Z",
       "lastError": "HTTP 403",
       "courseCount": 5,
